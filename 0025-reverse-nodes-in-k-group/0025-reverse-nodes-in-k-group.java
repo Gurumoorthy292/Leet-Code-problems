@@ -10,58 +10,55 @@
  */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
+        
+        ListNode result = null;
+        ListNode connect = null;
+        boolean flag = false;
+        
         ListNode start = head;
         ListNode end = head;
-        ListNode result = null;
-        ListNode previous = null;
         int count = 1;
-        boolean flag = false;
 
         while(end != null)
         {
             while(count < k)
             {
-                if(end.next == null)
-                {
+                if(end.next == null) {
                     flag = true;
                     break;
                 }
+                
                 end = end.next;
                 count++;
             }
-            if(flag)
-                break;
 
-            ListNode temp = end.next;
+            if(flag) break;
+
+            ListNode nextWin = end.next;
 
             ListNode curr = start;
             ListNode prev = null;
             ListNode prePrev = null;
-
-            while(curr != temp)
-            {
+            while(curr != nextWin){
                 prev = curr;
                 curr = curr.next;
                 prev.next = prePrev;
                 prePrev = prev;
-                
             }
 
-            if(previous == null)
+            if(connect == null) {
                 result = prePrev;
-            else
-                previous.next = prePrev;
-
-            previous = start;
-
-            start = temp;
-            end = temp;
+            }
+            else{
+                connect.next = prePrev;
+            }
+            connect = start;
+            start = nextWin;
+            end = nextWin;
             count = 1;
         }
 
-        if(previous != null)
-            previous.next = start;
-
+        connect.next = start;
         return result;
     }
 }
