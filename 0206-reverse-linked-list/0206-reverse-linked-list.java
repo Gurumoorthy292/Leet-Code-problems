@@ -9,19 +9,19 @@
  * }
  */
 class Solution {
-    public ListNode reverseList(ListNode head) {
-        ListNode prev = null;
-        ListNode prevPrev = null;
-        ListNode current = head;
+    public ListNode reverseList(ListNode head) 
+    {
+        ListNode curr = head;
+        ListNode prev = head;
+        ListNode prePrev = null;
 
-        while(current != null)
+        while(curr != null)
         {
-            prev = current;
-            current = current.next;
-            prev.next = prevPrev;
-
-            prevPrev = prev;
+            curr = prev.next;
+            prev.next = prePrev;
+            prePrev = prev;
+            prev = curr;
         }
-        return prevPrev;
+        return prePrev;
     }
 }
