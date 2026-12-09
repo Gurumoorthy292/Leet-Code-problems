@@ -64,6 +64,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | [0042-trapping-rain-water](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0056-merge-intervals/) | Medium |
+| [0066-plus-one](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0136-single-number/) | Easy |
@@ -161,6 +162,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0062-unique-paths/) | Medium |
+| [0066-plus-one](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0069-sqrtx/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0189-rotate-array/) | Medium |
