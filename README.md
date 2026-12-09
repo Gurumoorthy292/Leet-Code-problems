@@ -87,6 +87,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | [0682-baseball-game](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0682-baseball-game/) | Easy |
 | [0695-max-area-of-island](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0733-flood-fill/) | Easy |
 | [0735-asteroid-collision](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0739-daily-temperatures/) | Medium |
@@ -308,6 +309,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | [0238-product-of-array-except-self](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [0724-find-pivot-index](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0724-find-pivot-index/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
