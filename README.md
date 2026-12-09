@@ -105,6 +105,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | [1089-duplicate-zeros](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1089-duplicate-zeros/) | Easy |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
