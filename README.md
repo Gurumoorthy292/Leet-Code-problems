@@ -60,6 +60,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0036-valid-sudoku](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0053-maximum-subarray/) | Medium |
@@ -140,6 +141,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0036-valid-sudoku](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0036-valid-sudoku/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0146-lru-cache/) | Medium |
@@ -543,6 +545,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0036-valid-sudoku/) | Medium |
 | [0200-number-of-islands](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0695-max-area-of-island/) | Medium |
