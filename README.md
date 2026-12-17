@@ -179,6 +179,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | [0371-sum-of-two-integers](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0507-perfect-number](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0507-perfect-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [3099-harshad-number](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/3099-harshad-number/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
@@ -334,6 +335,7 @@ Thanks for stopping by! Happy Coding 👨‍💻✨
 | [0206-reverse-linked-list](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Gurumoorthy292/Leet-Code-problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
