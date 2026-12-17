@@ -10,12 +10,12 @@
  */
 class Solution {
     public int getDecimalValue(ListNode head) {
-        String s = "";
+        StringBuilder sb = new StringBuilder();
         ListNode curr = head;
         while(curr != null){
-            s += curr.val;
+            sb.append(curr.val);
             curr = curr.next;
         }
-        return Integer.parseInt(s , 2);
+        return Integer.parseInt(sb.toString() , 2);
     }
 }
